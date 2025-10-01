@@ -1,0 +1,45 @@
+# Build artifacts
+/target/
+vaultdb-core/target/
+vaultdb-cli/target/
+vaultdb-core/fuzz/target/
+
+# Cargo lock for libraries (keep for binaries)
+# Cargo.lock  # kept — deterministic builds for the CLI binary
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+*.cert
+
+# Fuzz artifacts (can be large and contain crash inputs)
+vaultdb-core/fuzz/artifacts/
+vaultdb-core/fuzz/corpus/
+vaultdb-core/fuzz/coverage/
+
+# Benchmark outputs
+bench_results.txt
+criterion/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test databases created during development
+demo-db/
+/data/
+*.db
+*.wal
+
+# Coverage reports
+tarpaulin-report.*
+lcov.info
+
+# Docs build
+/doc/

@@ -1,0 +1,12 @@
+[workspace]
+members = ["vaultdb-core", "vaultdb-cli"]
+exclude = ["vaultdb-core/fuzz"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["VaultDB Authors"]
+license = "MIT"
+
+# Bench harness is in vaultdb-core's benches/ directory
