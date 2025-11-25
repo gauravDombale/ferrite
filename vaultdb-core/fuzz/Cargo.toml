@@ -1,0 +1,39 @@
+[package]
+name = "vaultdb-core-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+# Keeps this crate independent from the parent workspace
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4"
+tempfile = "3"
+
+[dependencies.vaultdb-core]
+path = ".."
+
+[[bin]]
+name = "fuzz_target_1"
+path = "fuzz_targets/fuzz_target_1.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "fuzz_wal_reader"
+path = "fuzz_targets/fuzz_wal_reader.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "fuzz_page_decode"
+path = "fuzz_targets/fuzz_page_decode.rs"
+test = false
+doc = false
+bench = false
